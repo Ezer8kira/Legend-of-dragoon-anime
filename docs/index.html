@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111419">
+<title>The Road Home — The Legend of Dragoon</title>
+<meta name="description" content="A 90-second fan-made opening animatic for The Legend of Dragoon. Follow Dart from a snowy memory of Neet to the halls of Hellena.">
+<meta property="og:title" content="The Road Home · The Legend of Dragoon">
+<meta property="og:description" content="A fan-made opening animatic. 90 seconds, with music.">
+<meta property="og:image" content="https://ezer8kira.github.io/Legend-of-dragoon-anime/poster.jpg">
+<style>
+:root{color-scheme:dark;--paper:#f5eedf;--line:#ffffff22;--gold:#e7c489;--muted:#b7b4ae}
+*{box-sizing:border-box}
+body{margin:0;color:var(--paper);font:15px/1.5 system-ui,sans-serif;background:radial-gradient(ellipse 75% 75% at 13% 12%,#33252680,transparent),linear-gradient(#15171e,#0d1015);min-height:100vh}
+main{width:min(1110px,94vw,149vh);margin:auto;padding:clamp(18px,3.2vh,46px) 0 28px}
+header,.meta,.control,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{margin-bottom:clamp(15px,2.4vh,35px)}
+.brand,.kind,.label,footer,.chapter time{font:600 11px/1.4 system-ui;letter-spacing:.16em;text-transform:uppercase}
+.brand,.label{color:var(--gold)}.brand{display:flex;align-items:center;gap:9px}
+.kind{text-align:right;color:var(--muted);letter-spacing:.12em}
+h1{font:normal clamp(33px,5.6vh,60px)/1.1 Georgia,serif;letter-spacing:-.035em;margin:5px 0 0}
+header .meta{border-left:1px solid var(--line);padding:2px 0 2px 20px}
+button,a{color:inherit;cursor:pointer}button{font:inherit;background:none;border:0}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.film{box-shadow:0 14px 55px #0006;position:relative;background:black;isolation:isolate;outline:1px solid #fff2}
+video{background:#080909;display:block;width:100%;aspect-ratio:16/9;object-fit:contain}
+#start{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(0deg,#0a0d1940,transparent 50%);width:100%;height:100%}
+#start[hidden]{display:none}
+#start span{display:grid;place-items:center;width:clamp(60px,10vw,88px);aspect-ratio:1;border:1px solid #ffedc9;border-radius:50%;background:#101217ae;box-shadow:0 0 0 6px #0002;transition:.18s}
+#start:hover span{background:#372327d9;transform:scale(1.06)}
+#start svg{margin-left:5px}
+.control{margin:16px 0 6px;font-size:13px;gap:18px}
+time,output{font-family:ui-monospace,Consolas,monospace;font-variant-numeric:tabular-nums}
+#now{color:var(--gold);flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.control a,footer a{text-decoration:none;color:var(--muted)}.control a:hover,footer a:hover{color:var(--gold)}
+.track{position:relative;height:39px;display:grid;align-items:center}
+canvas{width:100%;height:38px;display:block}
+input{position:absolute;inset:0;width:100%;margin:0;opacity:0;cursor:pointer}
+.track:focus-within{outline:1px solid var(--gold)}
+nav{align-items:stretch;gap:7px;margin:10px 0 27px}
+.chapter{border-top:2px solid var(--line);text-align:left;padding:10px 3px 6px;flex:1;color:var(--muted);font-size:14px}
+.chapter time{display:block;font:12px/1.6 ui-monospace,Consolas,monospace;letter-spacing:.03em;opacity:.8}
+.chapter:hover,.chapter[aria-current=true]{border-color:var(--gold);color:var(--gold)}
+details{border-block:1px solid var(--line)}
+summary{list-style:none;display:flex;align-items:center;justify-content:space-between;cursor:pointer;padding:15px 0;font:23px Georgia,serif}
+summary::-webkit-details-marker{display:none}summary:after{content:'+';color:var(--gold)}details[open] summary:after{content:'−'}
+#list{display:grid;grid-template-columns:repeat(3,1fr);gap:3px 22px;padding-bottom:18px}
+#list button{text-align:left;font-size:14px;padding:7px;border-bottom:1px solid #ffffff0e}
+#list button:hover{background:#fff1}#list time{display:inline-block;width:8.3ch;color:var(--gold);margin-right:12px;font-size:12px}
+footer{margin-top:20px;color:#b2aaa2;font-weight:400;font-size:10px;letter-spacing:.09em}
+@media(max-width:730px){main{width:93vw}header .meta{display:none}nav{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 6px}.chapter{font-size:13px;padding:5px 0}.control{gap:9px;font-size:12px}#list{grid-template-columns:1fr}footer{align-items:flex-start}.brand{font-size:10px}.control a{white-space:nowrap}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body><main>
+<header>
+<div><div class="brand"><svg width="26" height="18" viewBox="0 0 34 24" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true"><path d="m17 2 5 10-5 10-5-10zM13 7 2 4l8 10 2 1M21 7l11-3-8 10-2 1"/><path fill="#d6644c" stroke="none" d="m17 7 2 5-2 5-2-5z"/></svg>The Legend of Dragoon</div>
+<h1>The Road Home</h1></div>
+<div class="meta"><div class="kind">Opening animatic<br>01:30 &nbsp;·&nbsp; 24 fps</div></div>
+</header>
+<div class="film">
+<video id="movie" controls playsinline preload="metadata" src="./opening.mp4" poster="./poster.jpg" aria-label="The Road Home, opening animatic with music"></video>
+<button id="start" aria-label="Play opening with sound" hidden><span><svg width="29" height="32" viewBox="0 0 29 32" fill="#fff4da" aria-hidden="true"><path d="M2 1L28 16L2 31Z"/></svg></span></button>
+</div>
+<div class="control"><output id="clock">0:00 / 1:30</output><span id="now">Dart in Neet</span><a href="./opening.mp4" download="The-Road-Home.mp4">Download MP4 ↓</a></div>
+<div class="track"><canvas id="wave" width="1800" height="78" aria-hidden="true"></canvas><input id="seek" aria-label="Seek by frame" type="range" min="0" max="2159" step="1" value="0"></div>
+<nav aria-label="Jump to a scene"></nav>
+<details><summary>Shot index</summary><div id="list"></div></details>
+<footer><span>Fan-made opening · Illustrated timing study</span><a href="https://github.com/Ezer8kira/Legend-of-dragoon-anime">GitHub ↗</a></footer>
+</main>
+<script>
+'use strict';
+const shots=[[0, "Dart in Neet"], [73, "Impossible stride"], [165, "Intact Seles"], [229, "Feyrbrand"], [272, "Dart parries"], [315, "Rose answers"], [380, "Glance"], [401, "Title"], [487, "Shana"], [595, "Lavitz"], [717, "The palace wipe"], [720, "Into the palace"], [723, "Albert in Bale"], [766, "Secretary"], [815, "Gold to dust"], [842, "Kongol"], [917, "Hellena at night"], [1003, "Fruegel"], [1089, "Shana in the cell"], [1153, "Lavitz escorted"], [1204, "Rush to the chair"], [1226, "Lloyd beside Fruegel"], [1248, "White diagonal"], [1250, "Steel pickup"], [1261, "First impact"], [1271, "Dart alone"], [1293, "Two threats"], [1336, "Recovery"], [1389, "Hellena"], [1440, "Lavitz arrives"], [1561, "Fruegel blocks the way"], [1604, "Club"], [1637, "One clash"], [1690, "Watcher above"], [1733, "Push to Lloyd"], [1776, "Lloyd’s smile"], [1791, "Held expression"], [1819, "Rest in Limestone Cave"], [1851, "Dart looks down"], [1862, "Ruby"], [1894, "Snow in the firelight"], [1937, "Empty ridge"], [1975, "Black Monster"], [1991, "One tap"], [2004, "Checking his friends"], [2050, "Relief"], [2100, "Together"]], peaks=[0, 11, 21, 19, 18, 22, 22, 20, 22, 23, 24, 21, 21, 24, 22, 30, 35, 33, 34, 29, 28, 27, 28, 30, 26, 29, 33, 32, 33, 34, 34, 33, 32, 31, 29, 28, 27, 30, 30, 29, 29, 28, 28, 28, 32, 35, 33, 34, 33, 33, 33, 33, 35, 32, 32, 30, 32, 29, 28, 31, 30, 29, 33, 33, 34, 33, 34, 34, 33, 33, 32, 34, 33, 32, 33, 34, 34, 33, 34, 33, 35, 34, 34, 34, 32, 33, 33, 35, 35, 33, 33, 33, 32, 33, 34, 34, 33, 33, 32, 32, 34, 32, 33, 32, 33, 32, 32, 31, 33, 30, 32, 33, 31, 32, 30, 32, 33, 32, 32, 32, 31, 31, 33, 33, 33, 33, 32, 32, 32, 32, 32, 33, 32, 33, 32, 32, 31, 32, 32, 30, 32, 30, 32, 30, 30, 31, 30, 31, 30, 32, 32, 32, 34, 34, 34, 33, 32, 30, 31, 33, 34, 33, 33, 31, 31, 29, 31, 33, 32, 32, 33, 30, 30, 31, 31, 32, 30, 33, 32, 33, 32, 33, 32, 33, 33, 33, 34, 33, 34, 33, 33, 33, 33, 33, 34, 33, 33, 33, 32, 33, 33, 33, 33, 33, 34, 33, 33, 32, 34, 33, 34, 34, 34, 35, 34, 34, 33, 34, 34, 34, 34, 33, 34, 33, 35, 34, 34, 34, 33, 33, 33, 34, 33, 33, 34, 33, 33, 33, 34, 33, 34, 34, 33, 34, 33, 35, 34, 35, 33, 33, 33, 33, 33, 34, 34, 33, 35, 33, 33, 33, 34, 33, 34, 33, 34, 33, 33, 33, 33, 33, 33, 33, 33, 32, 32, 33, 34, 34, 33, 34, 33, 33, 33, 30, 30, 30, 30, 29, 30, 30, 30, 30, 30, 30, 32, 32, 28, 26, 26, 29, 25, 29, 29, 35, 34, 33, 34, 35, 34, 35, 34, 34, 34, 35, 34, 34, 34, 34, 34, 35, 34, 34, 34, 34, 33, 34, 34, 34, 33, 33, 33, 33, 36, 33, 32, 30, 29, 29, 28, 14, 12, 10, 8, 5, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0];
+const chapters=[[0,'The road'],[401,'Title'],[723,'Bale'],[917,'Hellena'],[1250,'First strike'],[1776,'The smile'],[1819,'Cave'],[1894,'Neet'],[1991,'Return']];
+const $=id=>document.getElementById(id), v=$('movie'), play=$('start'),seek=$('seek'),ctx=$('wave').getContext('2d');
+const time=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+const go=n=>{v.currentTime=n/24;render(n)};
+let current=-1;
+function render(n){
+  let f=Math.max(0,Math.min(2159,n));
+  if(f===current && !v.ended)return;
+  current=f;seek.value=f;seek.setAttribute('aria-valuetext',time(f/24));
+  $('clock').textContent=time(v.ended?90:f/24)+' / 1:30';
+  $('now').textContent=shots.findLast(s=>s[0]<=f)[1];
+  const active=chapters.findLastIndex(s=>s[0]<=f);
+  navButtons.forEach((el,i)=>el.setAttribute('aria-current',String(i===active)));
+  ctx.clearRect(0,0,1800,78);
+  for(let i=0;i<peaks.length;i++){
+    const x=i*5,h=Math.max(2,peaks[i]);ctx.fillStyle=i*6<=f?'#e7c489':'#555966';ctx.fillRect(x,39-h,3,2*h)
+  }
+  ctx.fillStyle='#fff8eb';ctx.fillRect(f/2160*1800,0,3,78)
+}
+function scene([frame,name],kind){
+  const b=document.createElement('button'), mark=document.createElement('time'); b.className=kind;
+  mark.textContent=time(frame/24)+(kind==='chapter'?'':'.'+String(Math.floor(frame%24/24*100)).padStart(2,'0'));
+  b.append(mark,document.createTextNode(name));
+  b.onclick=()=>{go(frame);if(kind!=='chapter')v.scrollIntoView({block:'center'});v.play().catch(()=>{v.controls=true})};return b
+}
+const navButtons=chapters.map(s=>scene(s,'chapter'));
+document.querySelector('nav').append(...navButtons);
+$('list').append(...shots.map(s=>scene(s,'shot')));
+seek.oninput=()=>go(+seek.value);
+play.hidden=false;v.controls=false;
+play.onclick=()=>{v.controls=true;play.hidden=true;v.play().catch(()=>play.hidden=false)};
+v.onplay=()=>{v.controls=true;play.hidden=true};
+v.onended=()=>{render(2159);play.hidden=false;v.controls=false};
+v.onerror=()=>{play.hidden=true;v.controls=true;$('now').textContent='Video unavailable. Try the MP4 link.'};
+for(const e of ['timeupdate','seeked','loadedmetadata'])v.addEventListener(e,()=>render(Math.floor(v.currentTime*24+.0001)));
+document.addEventListener('keydown',e=>{if(e.target!==document.body)return;
+if(e.code==='Space'){e.preventDefault();v.paused?v.play():v.pause()}
+if(['ArrowLeft','ArrowRight'].includes(e.code)){e.preventDefault();v.pause();go(Math.min(2159,Math.max(0,current+(e.code==='ArrowLeft'?-1:1))))}});
+render(0);
+</script>
+</body></html>
