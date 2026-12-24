@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#111419">
 <title>The Road Home — The Legend of Dragoon</title>
-<meta name="description" content="A 90-second fan-made opening animatic for The Legend of Dragoon. Follow Dart from a snowy memory of Neet to the halls of Hellena.">
+<meta name="description" content="A 90-second fan-made anime opening for The Legend of Dragoon. Follow Dart from a snowy memory of Neet to the halls of Hellena.">
 <meta property="og:title" content="The Road Home · The Legend of Dragoon">
-<meta property="og:description" content="A fan-made opening animatic. 90 seconds, with music.">
+<meta property="og:description" content="A fan-made anime opening. 90 seconds, with music.">
 <meta property="og:image" content="https://raw.githubusercontent.com/Ezer8kira/Legend-of-dragoon-anime/main/docs/poster.jpg">
 <style>
 :root{color-scheme:dark;--paper:#f5eedf;--line:#ffffff22;--gold:#e7c489;--muted:#b7b4ae}
@@ -51,18 +51,18 @@ summary::-webkit-details-marker{display:none}summary:after{content:'+';color:var
 footer{margin-top:20px;color:#b2aaa2;font-weight:400;font-size:10px;letter-spacing:.09em}
 @media(max-width:730px){main{width:93vw}header .meta{display:none}nav{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 6px}.chapter{font-size:13px;padding:5px 0}.control{gap:9px;font-size:12px}#list{grid-template-columns:1fr}footer{align-items:flex-start}.brand{font-size:10px}.control a{white-space:nowrap}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
-:is(#part-one,#part-two,#combined){margin-top:40px;scroll-margin-top:16px;border-top:1px solid var(--line);padding-top:24px}
-:is(#part-one,#part-two,#combined) h2{font:normal clamp(32px,5vh,48px)/1.15 Georgia,serif;margin:4px 0 18px}
-:is(#part-one,#part-two,#combined) .control{justify-content:space-between;color:var(--muted)}
+:is(#part-one,#part-two,#part-three,#full,#combined){margin-top:40px;scroll-margin-top:16px;border-top:1px solid var(--line);padding-top:24px}
+:is(#part-one,#part-two,#part-three,#full,#combined) h2{font:normal clamp(32px,5vh,48px)/1.15 Georgia,serif;margin:4px 0 18px}
+:is(#part-one,#part-two,#part-three,#full,#combined) .control{justify-content:space-between;color:var(--muted)}
 </style>
 </head>
 <body><main>
 <header>
 <div><div class="brand"><svg width="26" height="18" viewBox="0 0 34 24" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true"><path d="m17 2 5 10-5 10-5-10zM13 7 2 4l8 10 2 1M21 7l11-3-8 10-2 1"/><path fill="#d6644c" stroke="none" d="m17 7 2 5-2 5-2-5z"/></svg>The Legend of Dragoon</div>
 <h1>The Road Home</h1></div>
-<div style="display:flex;gap:6px 14px;flex-wrap:wrap"><a class="label" href="#part-one">Part One ↓</a><a class="label" href="#part-two">Part Two ↓</a><a class="label" href="#combined">Watch together ↓</a></div>
-<div class="meta"><div class="kind">Opening animatic<br>01:30 &nbsp;·&nbsp; 24 fps</div></div>
-</header>
+<div style="display:flex;gap:6px 14px;flex-wrap:wrap"><a class="label" href="#part-one">Part One ↓</a><a class="label" href="#part-two">Part Two ↓</a><a class="label" href="#part-three">Part Three ↓</a><a class="label" href="#full">Full opening ↓</a></div>
+<div class="meta"><div class="kind">Original animatic<br>01:30 &nbsp;·&nbsp; 24 fps</div></div>
+</header><div class="label" style="margin-bottom:12px">Original animatic · <a href="#full">Watch the full animation ↓</a></div>
 <div class="film">
 <video id="movie" controls playsinline preload="metadata" src="./opening.mp4" poster="./poster.jpg" aria-label="The Road Home, opening animatic with music"></video>
 <button id="start" aria-label="Play opening with sound" hidden><span><svg width="29" height="32" viewBox="0 0 29 32" fill="#fff4da" aria-hidden="true"><path d="M2 1L28 16L2 31Z"/></svg></span></button>
@@ -83,8 +83,20 @@ footer{margin-top:20px;color:#b2aaa2;font-weight:400;font-size:10px;letter-spaci
 <div class="film"><video id="part-two-film" controls playsinline preload="none" src="./part-two.mp4" poster="./part-two.jpg" aria-label="Part Two with opening music"></video></div>
 <div class="control"><span>0:30 · 1080p · With music</span><a href="./part-two.mp4" download="The-Road-Home-Part-Two.mp4">Download MP4 ↓</a></div>
 </section>
+<section id="part-three" aria-labelledby="part-three-title">
+<div class="label">Animated opening</div>
+<h2 id="part-three-title">Part Three</h2>
+<div class="film"><video id="part-three-film" controls playsinline preload="none" src="./part-three.mp4" poster="./part-three.jpg" aria-label="Part Three with opening music"></video></div>
+<div class="control"><span>0:30 · 1080p · With music</span><a href="./part-three.mp4" download="The-Road-Home-Part-Three.mp4">Download MP4 ↓</a></div>
+</section>
+<section id="full" aria-labelledby="full-title">
+<div class="label">Parts One, Two &amp; Three</div>
+<h2 id="full-title">Full opening</h2>
+<div class="film"><video id="full-film" controls playsinline preload="none" src="./full-opening.mp4" poster="./full-opening.jpg" aria-label="The Road Home, complete animated opening with music"></video></div>
+<div class="control"><span>1:30 · 1080p · With music</span><a href="./full-opening.mp4" download="The-Road-Home-Full-Opening.mp4">Download MP4 ↓</a></div>
+</section>
 <section id="combined" aria-labelledby="combined-title">
-<div class="label">Continuous opening</div>
+<div class="label">Earlier comparison</div>
 <h2 id="combined-title">Parts One &amp; Two</h2>
 <div class="film"><video id="combined-film" controls playsinline preload="none" src="./parts-one-two.mp4" poster="./parts-one-two.jpg" aria-label="Parts One and Two with uninterrupted opening music"></video></div>
 <div class="control"><span>1:00 · 1080p · With music</span><a href="./parts-one-two.mp4" download="The-Road-Home-Parts-One-Two.mp4">Download MP4 ↓</a></div>
@@ -128,13 +140,13 @@ play.onclick=()=>{v.controls=true;play.hidden=true;v.play().catch(()=>play.hidde
 const part=$('part-film');
 const second=document.getElementById("part-two-film");
 const combined=document.getElementById("combined-film");
-const players=[v,part,second,combined];
+const players=[v,part,second,document.getElementById("part-three-film"),document.getElementById("full-film"),combined];
 for(const current of players) current.addEventListener("play",()=>{for(const other of players) if(other!==current)other.pause();if(current===v){v.controls=true;play.hidden=true}});
 
 v.onended=()=>{render(2159);play.hidden=false;v.controls=false};
 v.onerror=()=>{play.hidden=true;v.controls=true;$('now').textContent='Video unavailable. Try the MP4 link.'};
 for(const e of ['timeupdate','seeked','loadedmetadata'])v.addEventListener(e,()=>render(Math.floor(v.currentTime*24+.0001)));
-document.addEventListener('keydown',e=>{if(e.target!==document.body||!part.paused||!second.paused||!combined.paused||v.getBoundingClientRect().bottom<0)return;
+document.addEventListener('keydown',e=>{if(e.target!==document.body||players.some(player=>player!==v && !player.paused)||v.getBoundingClientRect().bottom<0)return;
 if(e.code==='Space'){e.preventDefault();v.paused?v.play():v.pause()}
 if(['ArrowLeft','ArrowRight'].includes(e.code)){e.preventDefault();v.pause();go(Math.min(2159,Math.max(0,current+(e.code==='ArrowLeft'?-1:1))))}});
 render(0);
