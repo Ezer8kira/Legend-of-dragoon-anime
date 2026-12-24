@@ -51,16 +51,16 @@ summary::-webkit-details-marker{display:none}summary:after{content:'+';color:var
 footer{margin-top:20px;color:#b2aaa2;font-weight:400;font-size:10px;letter-spacing:.09em}
 @media(max-width:730px){main{width:93vw}header .meta{display:none}nav{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 6px}.chapter{font-size:13px;padding:5px 0}.control{gap:9px;font-size:12px}#list{grid-template-columns:1fr}footer{align-items:flex-start}.brand{font-size:10px}.control a{white-space:nowrap}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
-#part-one{margin-top:40px;scroll-margin-top:16px;border-top:1px solid var(--line);padding-top:24px}
-#part-one h2{font:normal clamp(32px,5vh,48px)/1.15 Georgia,serif;margin:4px 0 18px}
-#part-one .control{justify-content:space-between;color:var(--muted)}
+:is(#part-one,#part-two){margin-top:40px;scroll-margin-top:16px;border-top:1px solid var(--line);padding-top:24px}
+:is(#part-one,#part-two) h2{font:normal clamp(32px,5vh,48px)/1.15 Georgia,serif;margin:4px 0 18px}
+:is(#part-one,#part-two) .control{justify-content:space-between;color:var(--muted)}
 </style>
 </head>
 <body><main>
 <header>
 <div><div class="brand"><svg width="26" height="18" viewBox="0 0 34 24" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true"><path d="m17 2 5 10-5 10-5-10zM13 7 2 4l8 10 2 1M21 7l11-3-8 10-2 1"/><path fill="#d6644c" stroke="none" d="m17 7 2 5-2 5-2-5z"/></svg>The Legend of Dragoon</div>
 <h1>The Road Home</h1></div>
-<a class="label" href="#part-one">Part One ↓</a>
+<div style="display:flex;gap:6px 14px;flex-wrap:wrap"><a class="label" href="#part-one">Part One ↓</a><a class="label" href="#part-two">Part Two ↓</a></div>
 <div class="meta"><div class="kind">Opening animatic<br>01:30 &nbsp;·&nbsp; 24 fps</div></div>
 </header>
 <div class="film">
@@ -76,6 +76,12 @@ footer{margin-top:20px;color:#b2aaa2;font-weight:400;font-size:10px;letter-spaci
 <h2 id="part-title">Part One</h2>
 <div class="film"><video id="part-film" controls playsinline preload="none" src="./part-one.mp4?v=voice4" poster="./part-one.jpg?v=2" aria-label="Part One with opening music"></video></div>
 <div class="control"><span>0:30 · 1080p · With music</span><a href="./part-one.mp4?v=voice4" download="The-Road-Home-Part-One.mp4">Download MP4 ↓</a></div>
+</section>
+<section id="part-two" aria-labelledby="part-two-title">
+<div class="label">Animated opening</div>
+<h2 id="part-two-title">Part Two</h2>
+<div class="film"><video id="part-two-film" controls playsinline preload="none" src="./part-two.mp4" poster="./part-two.jpg" aria-label="Part Two with opening music"></video></div>
+<div class="control"><span>0:30 · 1080p · With music</span><a href="./part-two.mp4" download="The-Road-Home-Part-Two.mp4">Download MP4 ↓</a></div>
 </section>
 <footer><span>Fan-made opening · The Legend of Dragoon</span><a href="https://github.com/Ezer8kira/Legend-of-dragoon-anime">GitHub ↗</a></footer>
 </main>
@@ -114,12 +120,12 @@ seek.oninput=()=>go(+seek.value);
 play.hidden=false;v.controls=false;
 play.onclick=()=>{v.controls=true;play.hidden=true;v.play().catch(()=>play.hidden=false)};
 const part=$('part-film');
-part.onplay=()=>v.pause();
-v.onplay=()=>{part.pause();v.controls=true;play.hidden=true};
+const second=document.getElementById("part-two-film");
+part.onplay=()=>{second.pause();v.pause()}; second.onplay=()=>{part.pause();v.pause()}; v.onplay=()=>{part.pause();second.pause();v.controls=true;play.hidden=true};
 v.onended=()=>{render(2159);play.hidden=false;v.controls=false};
 v.onerror=()=>{play.hidden=true;v.controls=true;$('now').textContent='Video unavailable. Try the MP4 link.'};
 for(const e of ['timeupdate','seeked','loadedmetadata'])v.addEventListener(e,()=>render(Math.floor(v.currentTime*24+.0001)));
-document.addEventListener('keydown',e=>{if(e.target!==document.body||!part.paused||v.getBoundingClientRect().bottom<0)return;
+document.addEventListener('keydown',e=>{if(e.target!==document.body||!part.paused||!second.paused||v.getBoundingClientRect().bottom<0)return;
 if(e.code==='Space'){e.preventDefault();v.paused?v.play():v.pause()}
 if(['ArrowLeft','ArrowRight'].includes(e.code)){e.preventDefault();v.pause();go(Math.min(2159,Math.max(0,current+(e.code==='ArrowLeft'?-1:1))))}});
 render(0);
