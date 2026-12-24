@@ -1,0 +1,9 @@
+/*
+!/.gitignore
+!/README.md
+!/docs/
+/docs/*
+!/docs/index.html
+!/docs/opening.mp4
+!/docs/.nojekyll
+!/docs/poster.jpg
